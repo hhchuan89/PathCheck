@@ -1,0 +1,11 @@
+/Volumes/Hoh/Repo/PathCheck/PathCheck.Lib/bin/Debug/net10.0/PathCheck.Lib.deps.json
+/Volumes/Hoh/Repo/PathCheck/PathCheck.Lib/bin/Debug/net10.0/PathCheck.Lib.dll
+/Volumes/Hoh/Repo/PathCheck/PathCheck.Lib/bin/Debug/net10.0/PathCheck.Lib.pdb
+/Volumes/Hoh/Repo/PathCheck/PathCheck.Lib/obj/Debug/net10.0/PathCheck.Lib.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Hoh/Repo/PathCheck/PathCheck.Lib/obj/Debug/net10.0/PathCheck.Lib.AssemblyInfoInputs.cache
+/Volumes/Hoh/Repo/PathCheck/PathCheck.Lib/obj/Debug/net10.0/PathCheck.Lib.AssemblyInfo.cs
+/Volumes/Hoh/Repo/PathCheck/PathCheck.Lib/obj/Debug/net10.0/PathCheck.Lib.csproj.CoreCompileInputs.cache
+/Volumes/Hoh/Repo/PathCheck/PathCheck.Lib/obj/Debug/net10.0/PathCheck.Lib.dll
+/Volumes/Hoh/Repo/PathCheck/PathCheck.Lib/obj/Debug/net10.0/refint/PathCheck.Lib.dll
+/Volumes/Hoh/Repo/PathCheck/PathCheck.Lib/obj/Debug/net10.0/PathCheck.Lib.pdb
+/Volumes/Hoh/Repo/PathCheck/PathCheck.Lib/obj/Debug/net10.0/ref/PathCheck.Lib.dll

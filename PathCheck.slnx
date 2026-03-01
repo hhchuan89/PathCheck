@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PathCheck.Lib/PathCheck.Lib.csproj" />
+  <Project Path="PathCheck.Tests/PathCheck.Tests.csproj" />
+</Solution>
